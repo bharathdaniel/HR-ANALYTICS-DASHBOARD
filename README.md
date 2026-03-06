@@ -6,8 +6,9 @@ The HR Analytics Dashboard is a data visualization project developed using Power
 
 This project demonstrates how data analytics and visualization techniques can support HR departments in making data-driven decisions for workforce management.
 
+<img width="1420" height="785" alt="Screenshot 2026-03-06 113631" src="https://github.com/user-attachments/assets/1e67fc6e-2e03-412a-b5d8-eebd5751f669" />
 
-<img width="1420" height="785" alt="Screenshot 2026-03-06 113631" src="https://github.com/user-attachments/assets/fb475009-d2b2-4ee4-a0a3-906ff7ea74bb" />
+
 
 ---
 
